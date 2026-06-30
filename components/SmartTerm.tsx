@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { LEXICON, LEXICON } from "@/lib/constants/lexicon";
+import { LEXICON } from "@/lib/constants/lexicon";
 import { BookOpen } from "lucide-react";
 
 interface SmartTermProps {
